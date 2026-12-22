@@ -32,3 +32,11 @@ To add an approved episode:
    one to the archive.
 
 This repository is public, so keep drafts that are not approved out of it.
+
+## Risk calculator (test version)
+
+`site/calculator/` is the ASCVD risk calculator, at https://ahmedmahmoudmd.org/calculator/.
+It is a finished build, so do not edit it here. The source is in
+https://github.com/Amahmoud44/Claude. To update it, run
+`npx expo export --platform web` there and replace everything in this folder with
+the new `dist` folder. It is marked as a test version and nothing links to it yet.
