@@ -1,0 +1,4 @@
+# Tells Netlify which folder is the website.
+# There is nothing to build: the files in "site" are published exactly as they are.
+[build]
+  publish = "site"
