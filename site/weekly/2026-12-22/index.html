@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Up to date in cardiology: December 22, 2026</title>
+<meta name="description" content="Five practice points from the November 2026 TCT and AHA meetings: blood pressure targets, statins after 70, lipoprotein(a), CT-guided PCI and TAVR in moderate aortic stenosis.">
+<link rel="canonical" href="https://ahmedmahmoudmd.org/weekly/2026-12-22/">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Colours and type come from ahmedmahmoudmd.org: venous blue = prevention, arterial red = intervention. */
+:root{color-scheme:light dark;
+ --paper:light-dark(#F6F7F9,#0B1017);--surface:light-dark(#fff,#121A25);--ink:light-dark(#132030,#E5E9EF);--muted:light-dark(#3F4B5A,#B3BECB);
+ --line:light-dark(#DCE1E7,#243041);--grid:light-dark(rgba(190,40,70,.07),rgba(255,90,110,.06));--grid2:light-dark(rgba(190,40,70,.14),rgba(255,90,110,.11));
+ --red:light-dark(#B3122E,#FF5C70);--blue:light-dark(#2C4F86,#86A9E6);--plaque:light-dark(#E2B65C,#C9A04E);--wall:light-dark(#E9C9C9,#5A3036);--wall2:light-dark(#F3E2E0,#3A2228);
+ --chip:light-dark(#EEF1F5,#1A2432);--steel:light-dark(#7C8896,#9AA7B6);--pale:light-dark(#CBD3DD,#33425A);
+ --disp:"Inter Tight","Segoe UI",system-ui,sans-serif;--body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.6 var(--body);overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--disp);line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:auto;padding-inline:16px}
+header{padding-block:28px 18px}h1{font-size:clamp(2rem,5vw,3.1rem);font-weight:800}header p{color:var(--muted);margin-top:8px;max-width:64ch}
+
+/* The stage: sizes use cqw so the same scene works wide (site) and tall (social video). */
+.player{background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.stage{container:stage/size;position:relative;aspect-ratio:16/9;overflow:hidden;background-color:var(--paper);
+ background-image:linear-gradient(var(--grid2) 1px,transparent 1px),linear-gradient(90deg,var(--grid2) 1px,transparent 1px),linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:40px 40px,40px 40px,8px 8px,8px 8px}
+.scene{position:absolute;inset:0;display:grid;grid-template:auto minmax(0,1fr)/47% 1fr;gap:1.5cqw 3cqw;padding:3.6cqw 4cqw 9.5cqw;visibility:hidden}
+.scene.on{visibility:visible}
+.scene h2{grid-column:1/-1;font-size:4.3cqw;font-weight:800}.scene h2 small{display:block;font:500 1.75cqw/1.3 var(--body);letter-spacing:0;color:var(--muted);margin-top:.7cqw}
+.scene svg{width:100%;height:100%;overflow:visible}.scene svg text{font:600 17px var(--body);fill:var(--ink)}
+.facts{display:grid;align-content:center;gap:1.7cqw}
+.cmp b.q{display:block;font:600 1.75cqw/1.3 var(--body);margin-bottom:.5cqw}
+.bar{display:grid;grid-template-columns:1fr 8.6cqw;align-items:center;gap:1cqw;margin-top:.55cqw}
+.track{position:relative;height:3.5cqw;background:var(--chip);border-radius:.6cqw;overflow:hidden}.track i{position:absolute;inset:0 auto 0 0;border-radius:.6cqw}
+.track span{position:absolute;left:1cqw;top:50%;transform:translateY(-50%);font:600 1.65cqw/1 var(--body);white-space:nowrap}
+.bar b{font:700 2.7cqw/1 var(--disp);font-variant-numeric:tabular-nums}
+.take{border-radius:1.2cqw;padding:1.4cqw 1.7cqw;color:light-dark(#fff,#0B1017);font:600 2.1cqw/1.3 var(--body)}
+.cap{position:absolute;inset:auto 0 0;padding:1.3cqw 4cqw 1.7cqw;min-height:8cqw;display:grid;place-items:center;text-align:center;font:500 1.95cqw/1.35 var(--body);background:var(--surface);border-top:1px solid var(--line)}
+.list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:2.6cqw 4cqw;align-content:center}.list li{font:500 2.1cqw/1.35 var(--body)}.list b{display:block;font:700 2.8cqw/1.25 var(--disp)}
+@container stage (max-aspect-ratio:1/1){
+ .scene{grid-template:auto 46cqw minmax(0,1fr)/1fr;gap:4cqw;padding:9cqw 6cqw 38cqw}.scene.solo{grid-template:auto minmax(0,1fr)/1fr}.stage:not(.nocap) .take{display:none}.cap.key{background:var(--c);color:light-dark(#fff,#0B1017);font-weight:600}.scene h2{font-size:9.2cqw}.scene h2 small{font-size:4cqw;margin-top:1.6cqw}
+ .scene svg text{font-size:21px}.facts{gap:3.4cqw;align-content:start}.cmp b.q{font-size:4cqw}.track{height:7.4cqw;border-radius:1.2cqw}.track i{border-radius:1.2cqw}.track span{font-size:3.7cqw;left:2cqw}.bar{grid-template-columns:1fr 18cqw;gap:2.4cqw;margin-top:1.2cqw}.bar b{font-size:6cqw}
+ .take{font-size:4.6cqw;padding:3cqw 3.6cqw;border-radius:2.6cqw}.cap{min-height:36cqw;padding:3cqw 6cqw 9cqw;font-size:4.5cqw}
+ .list{gap:3.4cqw}.list{grid-template-columns:1fr}.list li{font-size:4.1cqw}.list b{font-size:4.9cqw}}
+@media(max-width:640px){.stage:not(.film){aspect-ratio:9/16}}
+.film{position:fixed;inset:0;z-index:99;aspect-ratio:auto;background-size:80px 80px,80px 80px,16px 16px,16px 16px}
+
+.start{position:absolute;inset:0;border:0;background:none;display:grid;place-items:center}.start span{display:flex;gap:12px;align-items:center;background:var(--red);color:light-dark(#fff,#0B1017);font:600 1.1rem/1 var(--body);padding:18px 28px;border-radius:99px;box-shadow:0 8px 30px rgba(20,30,50,.25)}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px 16px;border-top:1px solid var(--line)}
+.btn{min-height:44px;padding:0 18px;border-radius:99px;border:1.5px solid var(--ink);background:none;font-weight:600}.btn.solid{background:var(--ink);color:var(--paper);min-width:92px}
+#seek{flex:1 1 160px;accent-color:var(--red);height:44px}.time{font-variant-numeric:tabular-nums;color:var(--muted);font-size:.9rem}
+.ch{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line)}
+.ch button{border:0;border-right:1px solid var(--line);background:none;text-align:left;padding:14px 16px;font:600 .95rem/1.3 var(--body);min-height:64px}.ch button:last-child{border:0}
+.ch button[aria-current=true]{background:var(--c);color:light-dark(#fff,#0B1017)}
+@media(max-width:760px){.ch{grid-template-columns:1fr}.ch button{border-right:0;border-bottom:1px solid var(--line);min-height:48px;padding:10px 16px}}
+section{padding-block:clamp(36px,6vw,72px) 0}.sec{font-size:clamp(1.6rem,3.6vw,2.4rem);font-weight:800;margin-bottom:18px}
+.trial{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,48px)}@media(max-width:760px){.trial{grid-template-columns:1fr}}
+.trial h3{font-size:1.5rem;margin-bottom:12px}.trial dl{margin:0}.trial dt{font-weight:600;margin-top:12px}.trial dd{margin:0;color:var(--muted)}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}.seg button{min-height:44px;padding:6px 16px;border-radius:99px;border:1.5px solid var(--line);background:var(--surface);font-weight:500}.seg button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--paper)}
+#dots{width:100%;height:auto;display:block}#dotnote{margin-top:10px;font-size:.95rem;color:var(--muted)}#dotnote b{font:700 1.9rem/1 var(--disp);color:var(--ink);margin-right:6px}
+ol.src{padding-left:1.3em;margin:0;display:grid;gap:12px}ol.src a,.radar a,.trial a{color:var(--blue)}ol.src li{overflow-wrap:anywhere}
+.radar{list-style:none;padding:0;margin:0;display:grid;gap:12px}details{border-top:1px solid var(--line);padding-block:14px}summary{font-weight:600;cursor:pointer;min-height:32px}details p{margin-top:10px;max-width:70ch}
+footer{padding-block:40px 56px;color:var(--muted);font-size:.9rem}
+/* Opened with ?embed (inside the weekly page): show only the picture, filling the frame. */
+.embed{overflow:hidden}.embed .start{display:none!important}
+</style></head><body>
+<header class="wrap"><p><a href="/weekly/" style="color:var(--blue)">All weekly updates</a></p><h1>Up to date in cardiology</h1><p>December 22, 2026. Five practice points from November's TCT and American Heart Association meetings, in under three minutes.</p></header>
+<main class="wrap">
+<div class="player" id="player"><div class="stage" id="stage"></div>
+<div class="ctl"><button class="btn solid" id="play">Play</button><input type="range" id="seek" min="0" max="100" step="0.1" value="0" aria-label="Position in episode"><span class="time" id="time"></span><button class="btn" id="speed" aria-label="Playback speed">1×</button><button class="btn" id="capb" aria-pressed="true">Captions on</button></div>
+<div class="ch" id="ch"></div></div>
+<section><h2 class="sec">Explore the numbers</h2><div class="trial"><div id="detail"></div><div><h3>Per 1,000 patients</h3><div class="seg" id="seg"></div><svg id="dots" viewBox="0 0 500 200" role="img" aria-labelledby="dotnote"></svg><p id="dotnote" aria-live="polite"></p></div></div></section>
+<section><h2 class="sec">Sources</h2><ol class="src" id="src"></ol></section>
+<section><h2 class="sec">Also worth a look</h2><ul class="radar" id="radar"></ul></section>
+<section><details><summary>Read the full script</summary><div id="script"></div></details><details><summary>How this episode was checked</summary><p>Trials were found through PubMed and conference coverage. Every figure here was checked against the journal abstract indexed in PubMed. The full papers sit behind a paywall and were not read, so the caveats listed are those visible in the abstracts. The narration is a computer-generated voice.</p></details></section>
+</main><footer class="wrap">Education for clinicians, not medical advice for an individual patient. Drawings are illustrative and not to scale.</footer>
+<audio id="au" src="narration.mp3" preload="none"></audio>
+<script>{
+const T=[
+{"id": "intro", "start": 0.4, "lines": [[0.4, "Welcome to Up to Date in Cardiology."], [2.95, "Five practice points from this November's TCT and American Heart Association meetings."], [8.72, "We start with prevention, and finish in the cath lab."]], "end": 12.28}, 
+{"id": "bp", "start": 12.28, "lines": [[12.28, "First, blood pressure. Two Brazilian trials compared a systolic target below 120 with a target below 140."], [20.2, "After an ischemic stroke or TIA, the lower target cut major cardiovascular events from 13.5 to 10.9 percent over about four years."], [31.17, "Serious kidney outcomes were more common."], [33.57, "In type 2 diabetes, the difference was not significant: 6.0 versus 6.7 percent."], [40.78, "So, consider going below 120 after a stroke, and watch the kidneys."]], "end": 45.81}, 
+{"id": "statin", "start": 45.81, "lines": [[45.81, "Second, statins after 70. STREAM enrolled 1,880 older adults with chronic conditions, but no known cardiovascular disease."], [56.3, "Stopping the statin was noninferior at two years, costing about two weeks of event-free time."], [62.05, "But look closer. Heart attack, stroke or death occurred in 12.7 percent of those who stopped, and 9.2 percent of those who continued."], [71.53, "So, stopping is a shared decision, not a default."]], "end": 75.27}, 
+{"id": "lpa", "start": 75.27, "lines": [[75.27, "Third, lipoprotein(a). In more than 8,000 patients with cardiovascular disease, monthly pelacarsen brought levels down to 64 nanomoles per liter, against 233 with placebo."], [88.84, "Yet after nearly five years, event rates were nearly identical: 12.3 versus 12.1 percent."], [96.22, "So, a high level still marks risk, but lowering it with this drug did not prevent events. Keep treating what is proven."]], "end": 104.1}, 
+{"id": "p4", "start": 104.1, "lines": [[104.1, "Fourth, into the cath lab. The P4 trial guided stenting with either a coronary CT scan or intravascular ultrasound."], [112.49, "At one year, target-vessel failure was 4.1 percent with CT and 4.6 percent with ultrasound. CT was noninferior."], [122.03, "So, if your patient already has a high-quality CT, use it to plan the stent."]], "end": 127.49}, 
+{"id": "progress", "start": 127.49, "lines": [[127.49, "Finally, moderate aortic stenosis. PROGRESS randomized 744 patients with at least one at-risk feature to TAVR or surveillance."], [138.46, "At two years, death or a heart failure event occurred in 16.7 percent with TAVR, and 23.9 percent with surveillance."], [147.21, "The gain was in heart failure. Deaths were not reduced."], [150.56, "So, look for at-risk features, and bring in the heart team earlier."]], "end": 154.97}, 
+{"id": "outro", "start": 154.97, "lines": [[154.97, "That's your update. Open any trial to see the numbers and the original paper."], [159.63, "This is education for clinicians, not advice for an individual patient."]], "end": 164.94}];
+const B='var(--blue)',R='var(--red)',P='var(--pale)';
+// c = colour of the chapter; cmp = bars on stage (at = narration line that reveals them); sets = per-1,000 comparisons
+const S={
+bp:{c:B,h:'How low should systolic go?',sub:'OPTIMAL-STROKE, OPTIMAL-DIABETES',nav:'Blood pressure targets',
+ cmp:[{at:1,q:'After stroke or TIA: major CV events',a:['Below 120',10.9],b:['Below 140',13.5]},{at:3,q:'Type 2 diabetes: major CV events',a:['Below 120',6.0],b:['Below 140',6.7]}],max:16,
+ take:'After a stroke, consider below 120. Watch the kidneys.',
+ d:[['What they did','Two open-label trials in Brazil randomized 4,368 patients with previous ischemic stroke or TIA, and 9,476 with type 2 diabetes and high cardiovascular risk, to a systolic target below 120 or below 140 mm Hg.'],['What they found','After stroke or TIA: hazard ratio 0.79 (95% CI 0.67 to 0.94, P = 0.007) over a median 3.9 years. In diabetes: hazard ratio 0.90 (95% CI 0.77 to 1.06, P = 0.20) over 4.0 years.'],['Keep in mind','In the stroke trial, a sustained fall in kidney function of 50% or more, or end-stage disease, was more common with intensive treatment. Achieved pressures were about 122 and 135 mm Hg.']],
+ sets:[['Stroke, below 120',109],['Stroke, below 140',135],['Diabetes, below 120',60],['Diabetes, below 140',67]],what:'had a major cardiovascular event over about 4 years'},
+statin:{c:B,h:'Can older adults stop their statin?',sub:'STREAM, NEJM',nav:'Statins after 70',
+ cmp:[{at:2,q:'Heart attack, stroke or death',a:['Stopped',12.7],b:['Continued',9.2]}],max:16,take:'Stopping is a shared decision, not a default.',
+ d:[['What they did','An open-label trial randomized 1,880 adults aged 70 or older, with at least two chronic conditions and no known cardiovascular disease, to stop or continue their statin.'],['What they found','Event-free time at two years was 2.0 weeks shorter after stopping (95% CI 0.3 to 3.7 weeks), inside the 5.2-week noninferiority margin.'],['Keep in mind','Noninferior does not mean identical. More primary events occurred after stopping (119 versus 87), and follow-up was about two years, which is short for prevention.']],
+ sets:[['Stopped',127],['Continued',92]],what:'had a heart attack, ischemic stroke or died over a median 103 weeks'},
+lpa:{c:B,h:'Lower Lp(a), but not fewer events',sub:'Lp(a)HORIZON, NEJM',nav:'Lipoprotein(a)',
+ cmp:[{at:1,q:'Major cardiovascular events',a:['Pelacarsen',12.3],b:['Placebo',12.1]}],max:16,take:'High Lp(a) still marks risk. Keep treating what is proven.',
+ d:[['What they did','A placebo-controlled trial randomized 8,350 patients with cardiovascular disease and Lp(a) of at least 70 mg/dL to monthly pelacarsen 80 mg or placebo.'],['What they found','Hazard ratio 1.02 (95% CI 0.90 to 1.15, P = 0.76) over a median 4.7 years. The result was the same in patients starting at 90 mg/dL or higher.'],['Keep in mind','This tests one drug in people who already have cardiovascular disease. It does not settle earlier treatment or other Lp(a) drugs still in trials.']],
+ sets:[['Pelacarsen',123],['Placebo',121]],what:'had a major cardiovascular event over a median 4.7 years'},
+p4:{c:R,h:'Planning a stent from a CT scan',sub:'P4, NEJM',nav:'CT-guided PCI',
+ cmp:[{at:1,q:'Target-vessel failure at 1 year',a:['CT-guided',4.1],b:['IVUS-guided',4.6]}],max:8,take:'Already have a high-quality CT? Use it to plan the stent.',
+ d:[['What they did','An open-label noninferiority trial randomized 1,105 patients with a stenosis above 70% and CT-derived FFR of 0.80 or less to CT-guided or ultrasound-guided PCI.'],['What they found','Risk difference -0.42 percentage points (95% CI -2.82 to 1.99, P < 0.001 for noninferiority). CT was not superior (P = 0.73).'],['Keep in mind','The trial was funded by GE HealthCare and Heartflow, which make CT technology. It compared CT with ultrasound guidance, not with angiography alone.']],
+ sets:[['CT-guided',41],['IVUS-guided',46]],what:'had target-vessel failure at 12 months'},
+progress:{c:R,h:'Moderate aortic stenosis: act earlier?',sub:'PROGRESS, NEJM',nav:'TAVR in moderate AS',
+ cmp:[{at:1,q:'Death or heart failure event, 2 years',a:['TAVR',16.7],b:['Surveillance',23.9]},{at:2,q:'Death from any cause, 2 years',a:['TAVR',8.4],b:['Surveillance',7.3]}],max:28,take:'Look for at-risk features. Bring in the heart team earlier.',
+ d:[['What they did','An open-label trial randomized 744 patients with moderate aortic stenosis and at least one at-risk feature to transfemoral TAVR or clinical surveillance. Mean age was 78.'],['What they found','Risk difference -7.2 percentage points (95% CI -13.1 to -1.3, P = 0.02). Heart failure events: 10.8% versus 19.0%.'],['Keep in mind','Deaths were not reduced. The trial was open-label and funded by Edwards Lifesciences, which makes the valve. Current guidelines, as cited in the paper, still recommend surveillance.']],
+ sets:[['TAVR',167],['Surveillance',239]],what:'died or had a heart failure event within 2 years (Kaplan-Meier estimate)'}};
+const SRC=[['Sampaio Silva G, et al. Intensive Blood-Pressure Control in Patients with Previous Ischemic Stroke. N Engl J Med. Nov 7, 2026.','10.1056/NEJMoa2612924'],['Santo K, et al. Intensive Blood-Pressure Lowering in Patients with Type 2 Diabetes. N Engl J Med. Nov 7, 2026.','10.1056/NEJMoa2612922'],['Rodondi N, et al. Discontinuing Statins in Older Adults without Cardiovascular Disease. N Engl J Med. Nov 7, 2026.','10.1056/NEJMoa2606634'],['Cho L, et al. Pelacarsen and Cardiovascular Outcomes in Patients with High Lipoprotein(a). N Engl J Med. Nov 7, 2026.','10.1056/NEJMoa2610159'],['Collet C, et al. Coronary CT Angiography versus Intravascular Ultrasound Guidance for PCI. N Engl J Med. Nov 1, 2026.','10.1056/NEJMoa2610771'],['Généreux P, et al. TAVR in Patients with Moderate Aortic Stenosis with At-Risk Features. N Engl J Med. Nov 2, 2026.','10.1056/NEJMoa2607326']];
+const own={bp:[0,1],statin:[2],lpa:[3],p4:[4],progress:[5]};
+const RADAR=[['Tricuspid edge-to-edge repair, longer follow-up (TRI-FR, Circulation, Dec 22): fewer heart failure hospitalizations, with no significant difference in cardiovascular death or tricuspid surgery.','10.1161/CIRCULATIONAHA.126.080397'],['OCT-guided left main PCI (OCCUPI subgroup, JACC Cardiovasc Interv, Dec 14): fewer events than angiography guidance in 229 patients.','10.1016/j.jcin.2026.09.012'],['Blood-pressure lowering across the risk spectrum (NEJM, Nov 26): relative benefit held even at a predicted 5-year risk below 4%, though absolute benefit was small.','10.1056/NEJMoa2607848']];
+const $=i=>document.getElementById(i),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ez=x=>{x=cl(x);return 1-(1-x)**3},mix=(a,b,k)=>a+(b-a)*k;
+const link=d=>`<a href="https://doi.org/${d}">doi.org/${d}</a>`;
+
+/* ---- Drawings: each returns SVG for local time. L(i) = seconds since narration line i began; t = ambient clock ---- */
+const at=(L,i,d=.7)=>ez(L(i)/d);
+const particle=(x,y,r,o)=>`<g transform="translate(${x} ${y})" opacity="${o}"><path d="M${r*.7} ${r*.5}q${r*.8} ${r*.1} ${r*.7} ${r*.9}t${r*.8} ${r*.7}" fill="none" stroke="${B}" stroke-width="4" stroke-linecap="round"/><circle r="${r}" fill="var(--plaque)"/><circle cx="${-r*.3}" cy="${-r*.35}" r="${r*.35}" fill="#fff" opacity=".45"/></g>`;
+const cellsSeed=[...Array(18)].map((_,i)=>[Math.sqrt((i+.6)/18.6)*82,i*2.4]);
+const ART={
+intro(L,t){const plaq=ez(L(1)/3),st=ez(L(2)/1.2),h=48*plaq*(1-st*.85);let c='',s='';for(let i=0;i<26;i++){const x=(i*41+t*46)%1066-30,n=Math.exp(-(((x-680)/80)**2))*plaq*(1-st)*.6,y=210+((i*37)%60-30)*(1-n);c+=`<ellipse cx="${x}" cy="${y}" rx="11" ry="7.5" fill="${R}" opacity=".85"/>`}
+ for(let i=0;i<14;i++)s+=`<path d="M${572+i*16} 162l8 24-8 24 8 24-8 24"/>`;const beat='h90l12-14 12 14h22l8 10 14-62 14 74 9-22h30l16-20 18 20h30';
+ return `<defs><linearGradient id="g1" gradientUnits="userSpaceOnUse" x2="1000"><stop stop-color="${B}"/><stop offset="1" stop-color="${R}"/></linearGradient><clipPath id="k1"><rect width="1000" height="345"/></clipPath></defs><g clip-path="url(#k1)"><rect y="128" width="1000" height="164" fill="var(--wall2)"/><rect y="142" width="1000" height="136" fill="var(--wall)"/><rect y="158" width="1000" height="104" fill="var(--paper)"/>${c}<path d="M560 158q120 ${h*2} 240 0zM560 262q120 ${-h*2} 240 0z" fill="var(--plaque)"/><g fill="none" stroke="var(--steel)" stroke-width="3.5" opacity="${st}">${s}</g><path d="M0 60${beat}${beat}${beat}${beat}" transform="translate(0 22)" fill="none" stroke="url(#g1)" stroke-width="4" stroke-linejoin="round" stroke-dasharray="1700" stroke-dashoffset="${1700*(1-cl((L(0)+.2)/7))}"/></g><text x="4" y="332" style="fill:${B};font-size:30px">Prevention</text><text x="996" y="332" text-anchor="end" style="fill:${R};font-size:30px">Intervention</text>`},
+bp(L,t){const v=mix(mix(152,140,ez((L(0)-3)/1.5)),mix(120,120,1),ez((L(0)-5.2)/1.6))+Math.sin(t*6)*.8,A=x=>(-210+(x-80)/120*240)*Math.PI/180,p=(x,r)=>[230+Math.cos(A(x))*r,215+Math.sin(A(x))*r];
+ const arc=(a,b,c,w)=>{const [x1,y1]=p(a,140),[x2,y2]=p(b,140);return `<path d="M${x1} ${y1}A140 140 0 ${b-a>90?1:0} 1 ${x2} ${y2}" fill="none" stroke="${c}" stroke-width="${w}"/>`};let k='';for(let x=80;x<=200;x+=10){const m=x%20==0,[a,b]=p(x,120),[c,d]=p(x,m?104:112);k+=`<path d="M${a} ${b}L${c} ${d}" stroke="var(--ink)" stroke-width="${m?3:1.5}"/>`;if(m){const[e,f]=p(x,84);k+=`<text x="${e}" y="${f+6}" text-anchor="middle">${x}</text>`}}
+ const [nx,ny]=p(v,64),kd=at(L,2),kid=(x,f)=>`<g transform="translate(${x} 160) scale(${f} 1)"><path d="M-12 -52c34-14 56 22 50 56s-34 58-56 46c-16-10-4-26 0-44 3-18-18-46 6-58z" fill="${R}"/><path d="M8 -38c18-2 24 22 20 38" fill="none" stroke="#fff" stroke-width="4" opacity=".35" stroke-linecap="round"/></g>`;
+ return `<path d="M330 330c60 50 110 10 130-10" fill="none" stroke="var(--steel)" stroke-width="12" stroke-linecap="round" opacity="${.9}"/><circle cx="230" cy="215" r="172" fill="var(--surface)" stroke="var(--steel)" stroke-width="10"/>${arc(80,120,B,14)}${arc(120,140,'var(--plaque)',14)}${arc(140,200,R,14)}${k}<path d="M230 215L${nx} ${ny}" stroke="var(--ink)" stroke-width="6" stroke-linecap="round"/><circle cx="230" cy="215" r="13" fill="var(--ink)"/><text x="230" y="300" text-anchor="middle">mm Hg systolic</text><g opacity="${kd}" transform="translate(500 ${mix(20,0,kd)})">${kid(-38,-1)}${kid(38,1)}<text x="0" y="246" text-anchor="middle">Watch kidney</text><text x="0" y="268" text-anchor="middle">function</text></g>`},
+statin(L,t){const stop=at(L,1,1.5);let s='';for(let r=0;r<2;r++)for(let i=0;i<7;i++){const n=r*7+i,f=ez((L(0)-1-n*.22)/.7),off=r==1?cl(stop*7-i):0,x=250+i*50,y=mix(-40,r?300:180,f);s+=`<g transform="translate(${x} ${y})" opacity="${f}"><circle r="19" fill="none" stroke="var(--steel)" stroke-width="2.5" stroke-dasharray="5 5" opacity="${off}"/><g opacity="${1-off}"><circle r="19" cy="3" fill="var(--steel)" opacity=".5"/><circle r="19" fill="var(--surface)" stroke="${B}" stroke-width="3"/><path d="M-11 0h22" stroke="${B}" stroke-width="3"/></g></g>`}
+ return `<g transform="translate(20 70)"><rect x="8" y="0" width="154" height="46" rx="8" fill="${B}"/><path d="M24 4v38M44 4v38M64 4v38M84 4v38M104 4v38M124 4v38M144 4v38" stroke="#fff" opacity=".3" stroke-width="3"/><path d="M18 46h134q18 14 18 34v180q0 16-16 16H16q-16 0-16-16V80q0-20 18-34z" fill="var(--plaque)"/><path d="M132 52q24 10 24 34v170q0 14-14 18h12q16 0 16-16V80q0-20-18-34z" fill="#000" opacity=".12"/><rect y="106" width="170" height="104" fill="var(--surface)"/><text x="85" y="152" text-anchor="middle" style="font-size:28px;font-weight:700">Statin</text><text x="85" y="180" text-anchor="middle">once daily</text></g>${s}<text x="231" y="232" style="font-size:20px">Continue</text><text x="231" y="352" style="font-size:20px" opacity="${stop}">Stop</text>`},
+lpa(L,t){const f=ez((L(0)-5)/3),ves=(cx,keep,l1,n)=>{let p='';cellsSeed.forEach(([r,a],i)=>{const o=i<keep?1:1-f;p+=particle(cx+Math.cos(a+t*.12)*r,175+Math.sin(a+t*.12)*r,11,o)});return `<circle cx="${cx}" cy="175" r="135" fill="var(--wall2)"/><circle cx="${cx}" cy="175" r="124" fill="var(--wall)"/><circle cx="${cx}" cy="175" r="106" fill="color-mix(in srgb,${R} 16%,var(--paper))"/>${p}<text x="${cx}" y="342" text-anchor="middle" style="font-size:20px">${l1}</text><text x="${cx}" y="376" text-anchor="middle" style="font-size:28px;font-weight:700" opacity="${f}">${n} nmol/L</text>`};return ves(150,5,'Pelacarsen',64)+ves(450,18,'Placebo',233)},
+p4(L,t){const a=t*70%360,st=at(L,2,1.6);let sp='';for(let i=0;i<20;i++)sp+=`<circle cx="${450+Math.cos(i*2.4)*(34+i%5*13)}" cy="${130+Math.sin(i*2.4)*(34+i%5*13)}" r="${5+i%3*2}" fill="#fff" opacity="${.12+i%4*.07}"/>`;
+ let s='';for(let i=0;i<14;i++)s+=`<path d="M${140+i*24} ${345-26*st}l12 ${26*st}-12 ${26*st}"/><path d="M${140+i*24} ${345-26*st}l-12 ${26*st} 12 ${26*st}"/>`;const n=24*(1-st*.8);
+ return `<circle cx="150" cy="130" r="122" fill="var(--steel)"/><circle cx="150" cy="130" r="122" fill="none" stroke="#fff" stroke-width="3" opacity=".35"/><circle cx="150" cy="130" r="84" fill="#1b2735"/><g transform="rotate(${a} 150 130)"><path d="M150 26l-62 160h124z" fill="${B}" opacity=".32"/><rect x="132" y="12" width="36" height="22" rx="5" fill="var(--surface)"/></g><circle cx="150" cy="130" r="42" fill="#cfd6de" opacity=".55"/><circle cx="150" cy="130" r="25" fill="#fff"/><path d="M127 119a25 25 0 0 1 24-14l-2 14z" fill="var(--plaque)"/>
+ <circle cx="450" cy="130" r="122" fill="#10161f"/>${sp}<circle cx="450" cy="130" r="56" fill="#06090e"/><circle cx="450" cy="130" r="78" fill="none" stroke="#cfd6de" stroke-width="5" opacity=".5"/><g transform="rotate(${a*1.6} 450 130)"><path d="M450 130V10A120 120 0 0 1 510 26z" fill="#9fb4d6" opacity=".3"/></g><circle cx="450" cy="130" r="13" fill="var(--steel)" stroke="#fff" stroke-width="2"/>
+ <text x="150" y="280" text-anchor="middle" style="font-size:20px">Coronary CT</text><text x="450" y="280" text-anchor="middle" style="font-size:20px">Intravascular ultrasound</text>
+ <rect x="90" y="304" width="420" height="82" fill="var(--wall)"/><rect x="90" y="315" width="420" height="60" fill="color-mix(in srgb,${R} 30%,var(--paper))"/><path d="M200 315q100 ${n*2} 200 0zM200 375q100 ${-n*2} 200 0z" fill="var(--plaque)"/><g fill="none" stroke="var(--steel)" stroke-width="3" opacity="${st}">${s}</g>`},
+progress(L,t){const beat=Math.max(0,Math.sin(t*5.2)),dep=ez((L(0)-4.6)/1.6),valve=(cx,open,tavr)=>{const o=mix(.06,open,beat)*92;let g='';for(let i=0;i<3;i++){const a=i*120-90,pt=(d,r)=>{const q=(a+d)*Math.PI/180;return `${cx+Math.cos(q)*r} ${170+Math.sin(q)*r}`};g+=`<path d="M${pt(-60,102)}A102 102 0 0 1 ${pt(60,102)}Q${pt(38,o*.95)} ${pt(0,o)}Q${pt(-38,o*.95)} ${pt(-60,102)}z" fill="${tavr?'var(--surface)':'var(--wall)'}" stroke="${tavr?'var(--steel)':R}" stroke-width="3" stroke-linejoin="round"/>`;if(!tavr)g+=[[-20,78],[8,66],[26,82]].map(([d,r],j)=>`<circle cx="${pt(d,r).split(' ')[0]}" cy="${pt(d,r).split(' ')[1]}" r="${7+j*2}" fill="var(--plaque)"/>`).join('')}
+ let fr='';if(tavr)for(let i=0;i<18;i++){const q=i*20*Math.PI/180,q2=(i*20+10)*Math.PI/180;fr+=`<path d="M${cx+Math.cos(q)*106} ${170+Math.sin(q)*106}L${cx+Math.cos(q2)*126} ${170+Math.sin(q2)*126}L${cx+Math.cos(q+.349)*106} ${170+Math.sin(q+.349)*106}"/>`}
+ return `<circle cx="${cx}" cy="170" r="140" fill="var(--wall2)"/><circle cx="${cx}" cy="170" r="128" fill="${tavr?'var(--chip)':'var(--wall)'}"/><circle cx="${cx}" cy="170" r="102" fill="${R}"/>${g}<g fill="none" stroke="var(--steel)" stroke-width="4">${fr}</g>`};
+ return valve(150,.5,0)+`<text x="150" y="346" text-anchor="middle" style="font-size:20px">Moderate stenosis</text><g opacity="${dep}" transform="translate(450 170) scale(${mix(.5,1,dep)}) translate(-450 -170)">${valve(450,.92,1)}</g><text x="450" y="346" text-anchor="middle" style="font-size:20px" opacity="${dep}">Transcatheter valve</text>`}
+};
+
+/* ---- Build the stage ---- */
+const keys=Object.keys(S),bar=(n,v,c)=>`<div class="bar"><div class="track"><i style="background:${c}" data-v="${v}"></i><span>${n}</span></div><b>${v.toFixed(1)}%</b></div>`;
+$('stage').innerHTML=T.map(({id})=>{const s=S[id];
+ if(id=='intro')return `<div class="scene solo" id="s-intro"><h2>Up to date in cardiology<small>Five practice points from November 2026</small></h2><svg viewBox="0 0 1000 345" style="grid-column:1/-1"></svg></div>`;
+ if(id=='outro')return `<div class="scene solo" id="s-outro"><h2>Five things to take to clinic</h2><ol class="list" style="grid-column:1/-1">${keys.map(k=>`<li><b style="color:${S[k].c}">${S[k].nav}</b>${S[k].take}</li>`).join('')}</ol></div>`;
+ return `<div class="scene" id="s-${id}"><h2>${s.h}<small>${s.sub}</small></h2><svg viewBox="0 0 600 400" aria-hidden="true"></svg><div class="facts">${s.cmp.map(c=>`<div class="cmp" data-at="${c.at}"><b class="q">${c.q}</b>${bar(...c.a,`color-mix(in srgb,${s.c} 45%,var(--surface))`)}${bar(...c.b,P)}</div>`).join('')}<p class="take" style="background:${s.c}">${s.take}</p></div></div>`}).join('')+`<p class="cap" id="cap"></p><button class="start" id="start"><span>Play episode</span></button>`;
+$('ch').innerHTML=keys.map(k=>`<button data-k="${k}" style="--c:${S[k].c}">${S[k].nav}</button>`).join('');
+$('src').innerHTML=SRC.map(([a,d])=>`<li>${a} ${link(d)}</li>`).join('');
+$('radar').innerHTML=RADAR.map(([a,d])=>`<li>${a} ${link(d)}</li>`).join('');
+$('script').innerHTML=T.map(s=>`<p>${s.lines.map(l=>l[1]).join(' ')}</p>`).join('');
+
+/* ---- Draw any moment of the episode; the video export calls this too ---- */
+const END=T[T.length-1].end,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;let shown='';
+const draw=t=>{let i=T.findIndex(s=>t<s.end);if(i<0)i=T.length-1;const s=T[i],el=$('s-'+s.id),L=n=>t-(s.lines[n]?s.lines[n][0]:1e9);
+ document.querySelectorAll('.scene').forEach(e=>e.classList.toggle('on',e==el));
+ if(ART[s.id])el.querySelector('svg').innerHTML=ART[s.id](L,calm?1:t);
+ const m=S[s.id];if(m){el.querySelectorAll('.cmp').forEach(c=>{const n=+c.dataset.at,o=ez(L(n)/.5);c.style.opacity=o;c.querySelectorAll('i').forEach((b,j)=>b.style.width=b.dataset.v/m.max*100*ez((L(n)-.3-j*.4)/1)+'%')});const k=ez(L(s.lines.length-1)/.5),tk=el.querySelector('.take');tk.style.opacity=k;tk.style.transform=`translateY(${(1-k)*12}px)`}
+ let c='';for(const l of s.lines)if(t>=l[0]-.05)c=l[1];if($('cap').textContent!=c)$('cap').textContent=c;$('cap').classList.toggle('key',!!m&&L(s.lines.length-1)>-.05);if(m)$('cap').style.setProperty('--c',m.c);
+ document.querySelectorAll('#ch button').forEach(b=>b.setAttribute('aria-current',b.dataset.k==s.id));if(m&&shown!=s.id)detail(s.id)};
+const fmt=x=>Math.floor(x/60)+':'+String(Math.floor(x%60)).padStart(2,'0');
+
+/* ---- Trial details and the per-1,000 grid ---- */
+const detail=k=>{shown=k;const s=S[k];$('detail').innerHTML=`<h3>${s.h}</h3><dl>${s.d.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl><p style="margin-top:14px">${own[k].map(i=>`Read the paper: ${link(SRC[i][1])}`).join('<br>')}</p>`;
+ $('seg').innerHTML=s.sets.map(([n],i)=>`<button data-i="${i}">${n}</button>`).join('');dots(0)};
+const dots=i=>{const s=S[shown],[,n]=s.sets[i];document.querySelectorAll('#seg button').forEach((b,j)=>b.setAttribute('aria-pressed',i==j));let h='';for(let j=0;j<1000;j++)h+=`<circle cx="${(j/20|0)*10+5}" cy="${j%20*10+5}" r="3.6" fill="${j<n?s.c:P}"/>`;$('dots').innerHTML=h;$('dotnote').innerHTML=`<b>${n}</b>of 1,000 ${s.what}.`};
+$('seg').onclick=e=>{const b=e.target.closest('button');if(b)dots(+b.dataset.i)};
+
+/* ---- Playback. If the audio cannot load, a silent clock keeps pictures and captions moving. ---- */
+const au=$('au');let mute=false,pos=0,on=false,last=0,rate=1;const now=()=>mute?pos:au.currentTime;au.onerror=()=>mute=true;$('seek').max=END;
+const ui=()=>{const t=now();draw(t||(on?0:4));$('seek').value=t;$('time').textContent=fmt(t)+' / '+fmt(END);$('play').textContent=on?'Pause':'Play'};
+const tick=n=>{if(!on)return;if(mute)pos+=(n-last)/1000*rate;last=n;if(now()>=END-.05||au.ended){on=false;au.pause()}ui();if(on)requestAnimationFrame(tick)};
+const go=async()=>{$('start').hidden=true;$('start').style.display='none';if(now()>=END-.3)jump(0);on=true;last=performance.now();if(!mute)try{await au.play()}catch(e){if(au.error)mute=true;else on=false}requestAnimationFrame(tick);ui()};
+const halt=()=>{on=false;au.pause();ui()},jump=t=>{pos=t;if(!mute)au.currentTime=t;ui()},toggle=()=>on?halt():go();
+$('play').onclick=$('start').onclick=toggle;$('seek').oninput=e=>{$('start').style.display='none';jump(+e.target.value)};
+$('ch').onclick=e=>{const b=e.target.closest('button');if(b){jump(T.find(s=>s.id==b.dataset.k).start+.02);if(!on)go()}};
+$('speed').onclick=()=>{rate={1:1.25,1.25:1.5,1.5:.75,.75:1}[rate];au.playbackRate=rate;$('speed').textContent=rate+'×'};
+$('capb').onclick=()=>{const h=$('cap').style.display!='none';$('cap').style.display=h?'none':'';$('stage').classList.toggle('nocap',h);$('capb').textContent=h?'Captions off':'Captions on';$('capb').setAttribute('aria-pressed',!h)};
+detail('bp');ui();
+/* The weekly page drives the episode through these. Keep the names the same in every episode. */
+window.episode={draw,END,now,jump,play:go,pause:halt,playing:()=>on,speed:r=>{rate=r;au.playbackRate=r},chapters:T.map(s=>({id:s.id,start:s.start}))};
+if(new URLSearchParams(location.search).has('embed')){document.body.classList.add('embed');$('stage').classList.add('film')}
+}</script></body></html>

@@ -1,0 +1,102 @@
+[
+ {
+  "id": "2026-12-22",
+  "date": "2026-12-22",
+  "title": "Blood pressure, statins, Lp(a), CT-guided PCI and TAVR",
+  "summary": "Five practice points from November's TCT and American Heart Association meetings",
+  "folder": "2026-12-22/",
+  "seconds": 164.94,
+  "closing": 154.97,
+  "findings": [
+   {
+    "kind": "prevention",
+    "start": 12.28,
+    "title": "Blood pressure targets",
+    "text": "After an ischemic stroke or TIA, a systolic target below 120 cut major cardiovascular events from 13.5% to 10.9%, but serious kidney outcomes were more common. In type 2 diabetes the difference was not significant (6.0% versus 6.7%).",
+    "takeaway": "After a stroke, consider below 120. Watch the kidneys.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "kind": "prevention",
+    "start": 45.81,
+    "title": "Statins after 70",
+    "text": "In older adults without known cardiovascular disease, stopping the statin was noninferior at two years. Even so, 12.7% of those who stopped had a heart attack, stroke or death, against 9.2% of those who continued.",
+    "takeaway": "Stopping is a shared decision, not a default.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "kind": "prevention",
+    "start": 75.27,
+    "title": "Lipoprotein(a)",
+    "text": "Monthly pelacarsen lowered Lp(a) in more than 8,000 patients with cardiovascular disease, but event rates were nearly identical to placebo: 12.3% versus 12.1%.",
+    "takeaway": "High Lp(a) still marks risk. Keep treating what is proven.",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "kind": "intervention",
+    "start": 104.1,
+    "title": "CT-guided PCI",
+    "text": "Stenting guided by coronary CT was noninferior to intravascular ultrasound. Target-vessel failure at one year was 4.1% with CT and 4.6% with ultrasound.",
+    "takeaway": "Already have a high-quality CT? Use it to plan the stent.",
+    "sources": [
+     5
+    ]
+   },
+   {
+    "kind": "intervention",
+    "start": 127.49,
+    "title": "TAVR in moderate aortic stenosis",
+    "text": "In patients with at least one at-risk feature, death or a heart failure event at two years occurred in 16.7% with TAVR and 23.9% with surveillance. The gain was in heart failure; deaths were not reduced.",
+    "takeaway": "Look for at-risk features. Bring in the heart team earlier.",
+    "sources": [
+     6
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "authors": "Sampaio Silva G, et al.",
+    "title": "Intensive Blood-Pressure Control in Patients with Previous Ischemic Stroke (OPTIMAL-STROKE).",
+    "where": "N Engl J Med. Nov 7, 2026.",
+    "doi": "10.1056/NEJMoa2612924"
+   },
+   {
+    "authors": "Santo K, et al.",
+    "title": "Intensive Blood-Pressure Lowering in Patients with Type 2 Diabetes (OPTIMAL-DIABETES).",
+    "where": "N Engl J Med. Nov 7, 2026.",
+    "doi": "10.1056/NEJMoa2612922"
+   },
+   {
+    "authors": "Rodondi N, et al.",
+    "title": "Discontinuing Statins in Older Adults without Cardiovascular Disease (STREAM).",
+    "where": "N Engl J Med. Nov 7, 2026.",
+    "doi": "10.1056/NEJMoa2606634"
+   },
+   {
+    "authors": "Cho L, et al.",
+    "title": "Pelacarsen and Cardiovascular Outcomes in Patients with High Lipoprotein(a) (Lp(a)HORIZON).",
+    "where": "N Engl J Med. Nov 7, 2026.",
+    "doi": "10.1056/NEJMoa2610159"
+   },
+   {
+    "authors": "Collet C, et al.",
+    "title": "Coronary CT Angiography versus Intravascular Ultrasound Guidance for PCI (P4).",
+    "where": "N Engl J Med. Nov 1, 2026.",
+    "doi": "10.1056/NEJMoa2610771"
+   },
+   {
+    "authors": "Généreux P, et al.",
+    "title": "TAVR in Patients with Moderate Aortic Stenosis with At-Risk Features (PROGRESS).",
+    "where": "N Engl J Med. Nov 2, 2026.",
+    "doi": "10.1056/NEJMoa2607326"
+   }
+  ]
+ }
+]
